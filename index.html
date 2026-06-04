@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Loading...</title>
+<style>
+body{
+    background:black;
+    color:#00ff00;
+    font-family:monospace;
+    text-align:center;
+    padding-top:100px;
+    margin:0;
+    overflow:hidden;
+}
+#msg{
+    font-size:28px;
+}
+</style>
+</head>
+<body>
+
+<h1 id="msg">Connecting to Mainframe...</h1>
+
+<script>
+const messages = [
+    "Accessing Secret Files...",
+    "Downloading Data...",
+    "Bypassing Security...",
+    "Process Complete!"
+];
+
+let i = 0;
+
+const interval = setInterval(() => {
+    if(i < messages.length){
+        document.getElementById("msg").innerText = messages[i];
+        i++;
+    } else {
+        clearInterval(interval);
+
+        document.body.innerHTML = `
+        <img src="https://i.postimg.cc/PxwBkF7z/In-Shot-202.jpg"
+        style="width:99vw;height:100vh;object-fit:cover;">
+        `;
+    }
+}, 1500);
+</script>
+
+</body>
+</html>
